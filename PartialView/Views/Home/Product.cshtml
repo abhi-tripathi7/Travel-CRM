@@ -1,0 +1,16 @@
+﻿@model IEnumerable<PartialView.Models.Product>
+
+<h1>Our Customers</h1>
+
+<div class="container">
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            <div class="col-md-4 align-content-center">
+                <partial name="_ProductsParyialView" model="item"></partial>
+            </div>
+        }
+    </div>
+</div>
+<br />
+<a class="btn btn-dark" asp-action="About">Return to Dashboard</a>

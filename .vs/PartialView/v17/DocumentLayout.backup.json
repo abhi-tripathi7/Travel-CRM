@@ -1,0 +1,361 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Net Core\\PartialView\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\models\\logindb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\models\\logindb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\models\\logincredentialcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\models\\logincredentialcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\models\\bookingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\models\\bookingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\home\\booking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\home\\booking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\shared\\_employee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\shared\\_employee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\home\\bookingshows.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\home\\bookingshows.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\shared\\_productsparyialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\shared\\_productsparyialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\views\\home\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\views\\home\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|d:\\.net core\\partialview\\partialview\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E492D0F4-85D8-49F6-A0DA-28630051B80C}|PartialView\\PartialView.csproj|solutionrelative:partialview\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "PartialView\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "PartialView\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-14T08:45:52.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Register.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Home\\Register.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Register.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Home\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T10:34:03.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Home\\Login.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T09:10:10.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginDb.cs",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Models\\LoginDb.cs",
+              "RelativeDocumentMoniker": "PartialView\\Models\\LoginDb.cs",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Models\\LoginDb.cs",
+              "RelativeToolTip": "PartialView\\Models\\LoginDb.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T07:30:28.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginCredentialContext.cs",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Models\\LoginCredentialContext.cs",
+              "RelativeDocumentMoniker": "PartialView\\Models\\LoginCredentialContext.cs",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Models\\LoginCredentialContext.cs",
+              "RelativeToolTip": "PartialView\\Models\\LoginCredentialContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T07:27:20.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "PartialView\\Models\\Booking.cs",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Models\\Booking.cs",
+              "RelativeToolTip": "PartialView\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T07:22:55.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Booking.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Booking.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Home\\Booking.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Booking.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Home\\Booking.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-07T18:29:23.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingContext.cs",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Models\\BookingContext.cs",
+              "RelativeDocumentMoniker": "PartialView\\Models\\BookingContext.cs",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Models\\BookingContext.cs",
+              "RelativeToolTip": "PartialView\\Models\\BookingContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T18:22:36.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\appsettings.json",
+              "RelativeDocumentMoniker": "PartialView\\appsettings.json",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\appsettings.json",
+              "RelativeToolTip": "PartialView\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-05T19:33:30.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Program.cs",
+              "RelativeDocumentMoniker": "PartialView\\Program.cs",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Program.cs",
+              "RelativeToolTip": "PartialView\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T07:15:29.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ContactUs.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\ContactUs.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Home\\ContactUs.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\ContactUs.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Home\\ContactUs.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-03T10:10:31.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BookingShows.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\BookingShows.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Home\\BookingShows.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\BookingShows.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Home\\BookingShows.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-07T18:51:17.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-03T12:35:14.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Employee.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Shared\\_Employee.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Shared\\_Employee.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Shared\\_Employee.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Shared\\_Employee.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-03T12:25:29.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "PartialView\\Models\\Product.cs",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Models\\Product.cs",
+              "RelativeToolTip": "PartialView\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T11:34:01.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-03T06:55:18.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-01T11:10:23.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Product.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Product.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Home\\Product.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\Product.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Home\\Product.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-01T11:43:36.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ProductsParyialView.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Shared\\_ProductsParyialView.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Shared\\_ProductsParyialView.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Shared\\_ProductsParyialView.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Shared\\_ProductsParyialView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-01T12:06:31.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "PartialView\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "PartialView\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-01T11:12:00.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\.Net Core\\PartialView\\PartialView\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PartialView\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\.Net Core\\PartialView\\PartialView\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PartialView\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAD8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T11:07:50.71Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

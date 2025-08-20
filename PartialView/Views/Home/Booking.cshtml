@@ -1,0 +1,63 @@
+﻿@model PartialView.Models.Booking
+
+@{
+    ViewData["Title"] = "New Booking";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">Book Your Trip</h2>
+
+    <form asp-action="Booking" method="post">
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label asp-for="CustomerName" class="form-label"></label>
+                <input asp-for="CustomerName" class="form-control" />
+                <span asp-validation-for="CustomerName" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Destination" class="form-label"></label>
+                <input asp-for="Destination" class="form-control" />
+                <span asp-validation-for="Destination" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label asp-for="StartDate" class="form-label"></label>
+                <input asp-for="StartDate" class="form-control" type="date" />
+                <span asp-validation-for="StartDate" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="EndDate" class="form-label"></label>
+                <input asp-for="EndDate" class="form-control" type="date" />
+                <span asp-validation-for="EndDate" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Activities" class="form-label"></label>
+            <textarea asp-for="Activities" class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="HotelDetails" class="form-label"></label>
+            <input asp-for="HotelDetails" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="TransportDetails" class="form-label"></label>
+            <input asp-for="TransportDetails" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Notes" class="form-label"></label>
+            <textarea asp-for="Notes" class="form-control" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit Booking</button>
+        <a asp-action="About" class="btn btn-secondary ms-2">Back to Dashboard</a>
+    </form>
+</div>
+

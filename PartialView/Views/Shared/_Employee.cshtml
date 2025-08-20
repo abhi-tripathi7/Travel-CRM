@@ -1,0 +1,224 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upcoming Trips | Travel CRM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .trip-card {
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+            transition: transform 0.2s ease;
+        }
+
+            .trip-card:hover {
+                transform: scale(1.02);
+            }
+
+        .trip-image {
+            max-height: 180px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .filter-section {
+            margin-bottom: 30px;
+        }
+
+        .rating {
+            color: #ffc107;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container py-4">
+
+        <!-- Title -->
+        <div class="text-center mb-4">
+            <h2 class="fw-bold">🌍 Upcoming Trips</h2>
+            <p class="text-muted">Find your next adventure</p>
+        </div>
+        <a class="btn btn-dark" asp-action="Booking">Book your Trip</a>
+        <br />
+
+        <!-- Filter & Search -->
+        @* <div class="row filter-section">
+            <div class="col-md-4 mb-2">
+                <select class="form-select">
+                    <option selected>Filter by Destination</option>
+                    <option>Paris</option>
+                    <option>Maldives</option>
+                    <option>Bali</option>
+                    <option>Tokyo</option>
+                </select>
+            </div>
+            <div class="col-md-4 mb-2">
+                <select class="form-select">
+                    <option selected>Filter by Month</option>
+                    <option>April</option>
+                    <option>May</option>
+                    <option>June</option>
+                    <option>July</option>
+                </select>
+            </div>
+            <div class="col-md-4 mb-2">
+                <input type="text" class="form-control" placeholder="Search by keyword...">
+            </div>
+        </div> *@
+        <br />
+        <!-- Trip Cards -->
+        <div class="row">
+
+
+    <!-- Trip Quick View Modal -->
+    <!-- Place this inside the <div class="row"> for trip cards -->
+    <!-- Trip 1: Paris -->
+    <div class="col-md-4">
+        <div class="card trip-card">
+            <img src="https://source.unsplash.com/400x200/?paris" class="card-img-top trip-image" alt="Paris">
+            <div class="card-body">
+                <h5 class="card-title d-flex justify-content-between">
+                    Paris Getaway
+                    <span class="badge bg-warning text-dark">Popular</span>
+                </h5>
+                <p class="card-text">5 Days | ₹75,000</p>
+                <p class="text-muted small">Start Date: April 25, 2025</p>
+                <div class="rating mb-2">★★★★☆</div>
+                <div class="d-flex justify-content-between">
+                    <button class="btn btn-outline-primary btn-sm">Quick View</button>
+                    <a href="#" class="btn btn-primary btn-sm">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trip 2: Maldives -->
+    <div class="col-md-4">
+        <div class="card trip-card">
+            <img src="https://source.unsplash.com/400x200/?maldives" class="card-img-top trip-image" alt="Maldives">
+            <div class="card-body">
+                <h5 class="card-title">Maldives Luxury Beach</h5>
+                <p class="card-text">4 Nights | ₹95,000</p>
+                <p class="text-muted small">Start Date: May 10, 2025</p>
+                <div class="rating mb-2">★★★★★</div>
+                <div class="d-flex justify-content-between">
+                    <button class="btn btn-outline-primary btn-sm">Quick View</button>
+                    <a href="#" class="btn btn-primary btn-sm">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trip 3: Bali -->
+    <div class="col-md-4">
+        <div class="card trip-card">
+            <img src="https://source.unsplash.com/400x200/?bali" class="card-img-top trip-image" alt="Bali">
+            <div class="card-body">
+                <h5 class="card-title">Bali Adventure</h5>
+                <p class="card-text">6 Days | ₹65,000</p>
+                <p class="text-muted small">Start Date: May 25, 2025</p>
+                <div class="rating mb-2">★★★★☆</div>
+                <div class="d-flex justify-content-between">
+                    <button class="btn btn-outline-primary btn-sm">Quick View</button>
+                    <a href="#" class="btn btn-primary btn-sm">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trip 4: Tokyo -->
+    <div class="col-md-4">
+        <div class="card trip-card">
+            <img src="https://source.unsplash.com/400x200/?tokyo" class="card-img-top trip-image" alt="Tokyo">
+            <div class="card-body">
+                <h5 class="card-title">Tokyo City Lights</h5>
+                <p class="card-text">5 Days | ₹82,000</p>
+                <p class="text-muted small">Start Date: June 15, 2025</p>
+                <div class="rating mb-2">★★★★☆</div>
+                <div class="d-flex justify-content-between">
+                    <button class="btn btn-outline-primary btn-sm">Quick View</button>
+                    <a href="#" class="btn btn-primary btn-sm">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trip 5: New York -->
+    <div class="col-md-4">
+        <div class="card trip-card">
+            <img src="https://source.unsplash.com/400x200/?newyork" class="card-img-top trip-image" alt="New York">
+            <div class="card-body">
+                <h5 class="card-title">New York Explorer</h5>
+                <p class="card-text">3 Days | ₹60,000</p>
+                <p class="text-muted small">Start Date: July 10, 2025</p>
+                <div class="rating mb-2">★★★☆☆</div>
+                <div class="d-flex justify-content-between">
+                    <button class="btn btn-outline-primary btn-sm">Quick View</button>
+                    <a href="#" class="btn btn-primary btn-sm">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trip 6: Dubai -->
+    <div class="col-md-4">
+        <div class="card trip-card">
+            <img src="https://source.unsplash.com/400x200/?dubai" class="card-img-top trip-image" alt="Dubai">
+            <div class="card-body">
+                <h5 class="card-title">Dubai Desert Tour</h5>
+                <p class="card-text">4 Days | ₹55,000</p>
+                <p class="text-muted small">Start Date: August 5, 2025</p>
+                <div class="rating mb-2">★★★★☆</div>
+                <div class="d-flex justify-content-between">
+                    <button class="btn btn-outline-primary btn-sm">Quick View</button>
+                    <a href="#" class="btn btn-primary btn-sm">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trip 7: Switzerland -->
+    <div class="col-md-4">
+        <div class="card trip-card">
+            <img src="https://source.unsplash.com/400x200/?switzerland" class="card-img-top trip-image" alt="Switzerland">
+            <div class="card-body">
+                <h5 class="card-title">Swiss Alps Adventure</h5>
+                <p class="card-text">7 Days | ₹1,20,000</p>
+                <p class="text-muted small">Start Date: September 10, 2025</p>
+                <div class="rating mb-2">★★★★★</div>
+                <div class="d-flex justify-content-between">
+                    <button class="btn btn-outline-primary btn-sm">Quick View</button>
+                    <a href="#" class="btn btn-primary btn-sm">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trip 8: Egypt -->
+    <div class="col-md-4">
+        <div class="card trip-card">
+            <img src="https://source.unsplash.com/400x200/?egypt,pyramids" class="card-img-top trip-image" alt="Egypt">
+            <div class="card-body">
+                <h5 class="card-title">Mystery of Egypt</h5>
+                <p class="card-text">6 Days | ₹85,000</p>
+                <p class="text-muted small">Start Date: October 1, 2025</p>
+                <div class="rating mb-2">★★★★☆</div>
+                <div class="d-flex justify-content-between">
+                    <button class="btn btn-outline-primary btn-sm">Quick View</button>
+                    <a href="#" class="btn btn-primary btn-sm">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+</body>
+</html>

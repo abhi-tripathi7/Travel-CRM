@@ -1,0 +1,250 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+    <div class="container-fluid">
+        <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+            <ul class="navbar-nav flex-grow-1" style="margin-right:13rem">
+                <li class="nav-item">
+                    <a class="nav-link text-dark " style="padding-left:333px" asp-area="" asp-controller="Home" asp-action="About">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark " style="padding-left:50px" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                </li>
+                @{
+                    if (@TempData["Email"] == null)
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-dark " style="padding-left:200px" asp-area="" asp-controller="Home" asp-action="Login">Login</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark " style="padding-left:0px" asp-area="" asp-controller="Home" asp-action="Register">/Register?</a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-dark " style="padding-left:100px" asp-area="">@TempData["Email"]</a>
+                            
+                        </li>
+                    }
+                }
+                
+               
+            </ul>
+            
+        </div>
+    </div>
+</nav>
+<head>
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel CRM Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* Header */
+        .header {
+            background-color: #007bff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 250px;
+            height: 100vh;
+            background-color: #343a40;
+            position: fixed;
+            left: 0;
+            top: 0;
+            padding-top: 0px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            font-size: 18px;
+            border-bottom: 1px solid #474d56;
+        }
+
+        .sidebar a:hover {
+            background-color: #007bff;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 260px;
+            padding: 20px;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        .card p {
+            color: gray;
+            font-size: 16px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #343a40;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <a class="btn" asp-action="About" style="left:10px">Dashboard</a>
+        <a class="btn" asp-action="Product" style="left:10px">Customer</a>
+        <a class="btn" asp-action="Booking" style="left:10px">Booking</a>
+        <a class="btn" asp-action="ContactUs" style="left:10px">Contact Us</a>
+        
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        
+
+        <!-- Header -->
+        <div class="header">
+            Travel CRM Dashboard
+        </div>
+
+        <!-- Cards -->
+        <div class="card">
+            <div class="d-flex justify-content-between align-items-center">
+                <h3 class="mb-0">Total Customers</h3>
+                <a asp-controller="Home" asp-action="Product" class="btn btn-sm btn-primary">
+                    View Details
+                </a>
+            </div>
+            <p>06</p>
+        </div>
+
+        <div class="card">
+            <div class="d-flex justify-content-between align-items-center">
+                <h3 class="mb-0">Upcoming Trips</h3>
+                <a asp-controller="Home" asp-action="Index" class="btn btn-sm btn-primary">
+                    View Details
+                </a>
+            </div>
+            <p>08</p>
+        </div>
+
+        <div class="card">
+            <div class="d-flex justify-content-between align-items-center">
+                <h3 class="mb-0">Our Bookings</h3>
+                <a asp-controller="Home" asp-action="BookingShows" class="btn btn-sm btn-primary">
+                    View Details
+                </a>
+            </div>
+            <p>08</p>
+        </div>
+
+        <div class="card">
+            <h3>Revenue</h3>
+            <p>50,000</p>
+        </div>
+
+        @* <!-- Bookings Table -->
+        <h2>Recent Bookings</h2>
+        <table>
+            <tr>
+                <th>Customer</th>
+                <th>Destination</th>
+                <th>Booking Date</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>John Doe</td>
+                <td>Paris</td>
+                <td>2025-04-02</td>
+                <td style="color: green;">Confirmed</td>
+            </tr>
+            <tr>
+                <td>Mary Jane</td>
+                <td>New York</td>
+                <td>2025-04-05</td>
+                <td style="color: orange;">Pending</td>
+            </tr>
+            <tr>
+                <td>Robert Smith</td>
+                <td>Dubai</td>
+                <td>2025-04-10</td>
+                <td style="color: red;">Cancelled</td>
+            </tr>
+        </table>
+
+    </div>
+    
+ *@
+ 
+        <h2>Recent Booked Customer</h2>
+        <br />
+        <div class="container">
+            <div class="row">
+                @foreach (var item in Model)
+                {
+                    <div class="col-md-4 align-content-center">
+                        <partial name="_ProductsParyialView" model="item"></partial>
+                    </div>
+                }
+            </div>
+        </div>
+    <!-- Footer -->
+    <div class="footer">
+        &copy; 2025 Travel CRM. All Rights Reserved.
+    </div>
+
+</body>
+</html>
